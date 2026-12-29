@@ -1756,7 +1756,7 @@
 			(uuid "9d08e551-0ace-4145-8591-932382886e0d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-323_SC-70.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2048,7 +2048,7 @@
 				(xyz 0 -0 0)
 			)
 			(scale
-				(xyz 1 1 1.1)
+				(xyz 1 1 1)
 			)
 			(rotate
 				(xyz -0 -0 -180)
@@ -6612,7 +6612,7 @@
 			(uuid "aac729a0-21f9-4564-ace5-17fc75b40d43")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SON.3dshapes/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DLH0010A_WSON-10-1EP_2.2x2mm_P0.4mm_EP0.9x1.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12257,7 +12257,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/components/steps/SMA_L4.3-W2.6-LS5.1-RD.step"
 			(offset
-				(xyz 0 -0 0)
+				(xyz 0 0 1.1)
 			)
 			(scale
 				(xyz 1 1 1)
