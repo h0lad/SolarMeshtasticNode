@@ -34,6 +34,8 @@ Combined with a solar panel this device can be placed in remote areas to cover a
 | 19 | GPIO20 | UART RX (J4 JST-PH 1x4) |
 | 20 | GPIO21 | UART TX (J4 JST-PH 1x4) |
 
+For pins 9 and 10, see the voltage dividers in the [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fh0lad%2FSolarMeshtasticNode%2Fblob%2Fmain%2Fpcb%2FMeshtasticNode_BQ25185.kicad_sch&view=schematic) and locate R11 through R14 on the [PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fh0lad%2FSolarMeshtasticNode%2Fblob%2Fmain%2Fpcb%2FMeshtasticNode_BQ25185.kicad_pcb&view=pcb). Both open in your browser.
+
 RST is not routed through a HT-CT62 pin. Reset is performed by the APX803L05 brown-out IC (U4) and push button (SW4) pulling the TPS22917 load switch ON pin low cutting the 3.0V rail to the module.
 
 **Info** 
